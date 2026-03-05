@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Score Keeper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scoreboard">
+        <h1 id="scrkpr">
+            Score Keeper
+        </h1>
+        <h2>
+            <span id="p1scr">0</span>
+            to
+            <span id="p2scr">0</span>
+        </h2>
+        <h3>
+            <div><span id="win"></span></div>
+        </h3>
+        <h4><div><span id="win_cond"></span></div></h4>
+        <label for="playTo">Play to</label>
+        <select id="playTo">
+            <option value="0">-</option>
+            <option value="3">3</option>
+            <option value="5">5</option>
+            <option value="7">7</option>
+            <option value="10">10</option>
+        </select>
+        <button id="p1but">+1 player one</button>
+        <button id="p2but">+1 player two</button>
+        <button id="rst">Reset</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

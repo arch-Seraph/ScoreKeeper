@@ -1,0 +1,82 @@
+.winner {
+    color: green;
+    font-weight: bold;
+}
+.loser {
+    color: red;
+    font-weight: bold;
+}
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(img1.png) no-repeat center center fixed;
+    background-size: cover;
+}
+/* .scoreboard {
+    background: rgba(255, 255, 255, 0.3);
+    text-align: center;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+} */
+
+.scoreboard {
+    background: rgba(255, 255, 255, 0.3);
+    text-align: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:maroon;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    margin: 0;
+    padding: 0.5rem;
+    position: relative;
+    top: 0;
+}
+
+#p1scr, #p2scr {
+    font-size: 3rem;
+    font-weight: bold;
+}
+button {
+    padding: 0.2rem 1rem;
+    margin: -0.1rem;
+    border: none;
+    border-radius: 1rem;
+    background-color: beige;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background-color:burlywood
+}
+#win {
+    font-size: 2rem;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: maroon;
+}
+select {
+    padding: 0.1rem;
+    margin: 0rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: beige;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+select:hover {
+    background-color:burlywood;
+}
